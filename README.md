@@ -1,6 +1,6 @@
 # Predicting incomplete adherence to ivermectin mass drug administration for onchocerciasis in Ghana using machine learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24608647.svg)](https://doi.org/10.5281/zenodo.24608647)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24609069.svg)](https://doi.org/10.5281/zenodo.24609069)
 
 This repository has the analysis code and a de-identified dataset for the manuscript *Predicting incomplete
 adherence to ivermectin mass drug administration for onchocerciasis in Ghana using machine learning: a
@@ -90,5 +90,5 @@ gave written informed consent.
 - Code: MIT licence (`LICENSE`)
 - Data: CC BY 4.0 (`data/LICENSE-DATA.md`)
 
-Please cite the archived release on Zenodo, https://doi.org/10.5281/zenodo.24608647 (see `CITATION.cff`), and the associated article once
+Please cite the archived release on Zenodo, https://doi.org/10.5281/zenodo.24609069 (see `CITATION.cff`), and the associated article once
 published.

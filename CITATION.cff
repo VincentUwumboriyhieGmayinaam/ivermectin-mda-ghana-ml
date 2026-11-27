@@ -4,7 +4,7 @@ title: "Predicting incomplete adherence to ivermectin mass drug administration f
 version: 1.0.1
 date-released: 2026-11-27
 license: MIT
-doi: "10.5281/zenodo.24608647"
+doi: "10.5281/zenodo.24609069"
 repository-code: "https://github.com/VincentUwumboriyhieGmayinaam/ivermectin-mda-ghana-ml"
 authors:
   - family-names: "Gmayinaam"
