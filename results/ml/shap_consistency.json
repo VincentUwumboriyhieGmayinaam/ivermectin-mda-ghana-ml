@@ -1,0 +1,31 @@
+{
+  "Logistic regression": {
+    "spearman": 0.7154150197628458,
+    "top5": [
+      "subdistrict",
+      "t_go_blind",
+      "t_ignorant",
+      "knowledge_pct",
+      "nt_ridiculous"
+    ]
+  },
+  "XGBoost": {
+    "spearman": 0.775691699604743,
+    "top5": [
+      "knowledge_pct",
+      "subdistrict",
+      "t_go_blind",
+      "education",
+      "t_ignorant"
+    ]
+  },
+  "k-nearest neighbours": {
+    "top5": [
+      "subdistrict",
+      "t_ignorant",
+      "t_go_blind",
+      "nt_ridiculous",
+      "supports_longer_period"
+    ]
+  }
+}

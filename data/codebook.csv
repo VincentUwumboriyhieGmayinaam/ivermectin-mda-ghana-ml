@@ -1,0 +1,219 @@
+variable,label,type,value_labels,n_missing
+participant_id,Sequential participant number (assigned for this release),int64,,0
+Nameofsubdistrict,Name of sub district,str,,0
+Whatisyourage,What is your age,int8,,0
+Whatisyoursex,What is your sex,str,,0
+Whatisyourethnicity,What is your ethnicity ,str,,0
+Ifotherspecify,If other specify,str,,421
+Whatisyoureducationallevel,What is your educational level ,str,,0
+Whatisyourmaritalstatus,What is your marital status ,str,,1
+Doyouhavechildren,Do you have children? ,str,,0
+Ifyeshowmanyarethey,"If yes, how many are they?",float64,,149
+Whichreligiondoyoubelong,Which religion do you belong?,str,,0
+Whatworkdoyoudo,What work do you do?,str,,2
+Whatisyouraveragemonthlyinc,What is your average monthly income?,float64,,5
+Howlonghaveyoulivedhere,How long have you lived here?,str,,3
+KNOWLEDGEOFCOMMUNITYMEMBERSA,KNOWLEDGE OF COMMUNITY MEMBERS ABOUT IVERMECTIN DRUG ADMINISTRATION,float64,,423
+Haveyoueverheardaboutonchoc,Have you ever heard about onchocerciasis before?,str,,1
+Ifyeswhatisit,"If yes, what is it ?",str,,33
+Otherspecify,Other specify ,float64,,423
+Whereorhowdidyouhearabout,Where or how did you hear about onchocerciasis ,str,,30
+AA,Where or how did you hear about onchocerciasis /From relatives ,float64,,34
+AB,Where or how did you hear about onchocerciasis /Health worker/ volunteer ,float64,,34
+AC,Where or how did you hear about onchocerciasis /Information centre ,float64,,34
+AD,Where or how did you hear about onchocerciasis /church/ mosque ,float64,,34
+AE,Where or how did you hear about onchocerciasis /Others ,float64,,34
+AF,If other specify ,str,,421
+Doyouknowhowonchocerciasisi,Do you know how onchocerciasis is transmitted? ,str,,24
+Ifyeshowisonchocerciasistr,"If yes, how is onchocerciasis transmitted? ",str,,34
+AI,If other specify ,float64,,423
+Ifitisaninsectwhatisthe,"If it is an insect,  what is the name of the insect",str,,26
+AK,"If other, specify ",str,,417
+Howdoesitinsecttransmits,How does it ( insect) transmits the onchocerciasis ,str,,30
+whichofthefollowingisorare,which of the following is or are sign(s) and symptom(s) of ochocerciasis,str,,31
+AN,which of the following is or are sign(s) and symptom(s) of ochocerciasis/Skin ra,float64,,33
+AO,which of the following is or are sign(s) and symptom(s) of ochocerciasis/Fever,float64,,33
+AP,which of the following is or are sign(s) and symptom(s) of ochocerciasis/Diarrho,float64,,33
+AQ,which of the following is or are sign(s) and symptom(s) of ochocerciasis/Itching,float64,,33
+AR,which of the following is or are sign(s) and symptom(s) of ochocerciasis/Eye red,float64,,33
+Whichofthefollowingisorare,Which of the following is or are effect(s) of onchocerciasis,str,,31
+AT,Which of the following is or are effect(s) of onchocerciasis/Blindness/ visual i,float64,,33
+AU,Which of the following is or are effect(s) of onchocerciasis/Extreme itching ,float64,,33
+AV,Which of the following is or are effect(s) of onchocerciasis/Skin disfigurement/,float64,,33
+AW,Which of the following is or are effect(s) of onchocerciasis/Enlarged groin,float64,,33
+AX,Which of the following is or are effect(s) of onchocerciasis/Light sensitivity ,float64,,33
+Howcanonchocerciasisbepreven,How can onchocerciasis be prevented?,str,,31
+AZ,How can onchocerciasis be prevented?/Through medication ,float64,,33
+BA,How can onchocerciasis be prevented?/Wearing of heavy long sleeve shirt and pant,float64,,33
+BB,How can onchocerciasis be prevented?/sleeping under insecticide treated net,float64,,33
+BC,How can onchocerciasis be prevented?/Eating nutritious meals ,float64,,33
+BD,How can onchocerciasis be prevented?/Killing of the insects,float64,,33
+Doyouknowthatthereisadrug,Do you know that there is a drug for prevention and treatment of onchocerciasis?,str,,22
+Ifyeswhatisthenameofthe,"If yes, what is the name of the drug?",str,,34
+BG,"If other, specify",float64,,423
+Howdopeopleinyourcommunity,How do people in your community see the ivermectine drug,str,,2
+BI,How do people in your community see the ivermectine drug/It prevents skin itchin,float64,,33
+BJ,How do people in your community see the ivermectine drug/It prevents malaria,float64,,33
+BK,How do people in your community see the ivermectine drug/It prevents skin rashes,float64,,33
+BL,How do people in your community see the ivermectine drug/They are not interested,float64,,33
+whichpeoplecantaketheiverme,which people can take the ivermectin drug ,str,,2
+BN,which people can take the ivermectin drug /Everyone ,float64,,33
+BO,which people can take the ivermectin drug /Adults ,float64,,33
+BP,which people can take the ivermectin drug /Children ,float64,,33
+BQ,which people can take the ivermectin drug /Males,float64,,33
+BR,which people can take the ivermectin drug /Females ,float64,,33
+whichpeoplecannottaketheiv,which people can not take the ivermectin drug? ,str,,2
+BT,which people can not take the ivermectin drug? /Seriously sick ,float64,,34
+BU,which people can not take the ivermectin drug? /Pregnant women/breastfeeding mot,float64,,34
+BV,which people can not take the ivermectin drug? /People who are under height/< 90,float64,,34
+BW,which people can not take the ivermectin drug? /Blind people ,float64,,34
+BX,which people can not take the ivermectin drug? /Others ,float64,,34
+BY,If other specify ,str,,421
+Cansomeonesclinicalstatepre,Can someone's clinical state prevent him or her from taking the ivermectin drug ,str,,1
+Canchildrentakeivermectinedr,Can children take ivermectine drug ,str,,2
+Ifnowhy,"If no, why?",str,,404
+IfnowhyItisfamilyplannin,"If no, why?/It is family planning ",float64,,404
+IfnowhyTheyarenotinteres,"If no, why?/They are not interested ",float64,,404
+IfnowhyReligiousbeliefs,"If no, why?/Religious beliefs ",float64,,404
+IfnowhyTheydontlikeit,"If no, why?/They don't like it ",float64,,404
+Ifnowhyothers,"If no, why?/others ",float64,,404
+IfnowhyOption6,"If no, why?/Option 6",float64,,404
+IfnowhyItcanhurtorkill,"If no, why?/It can hurt or kill them ",float64,,404
+IfnowhyTheyareunderheigh,"If no, why?/They are under height ",float64,,404
+IfnowhyTheyaretooyoung,"If no, why?/They are too young ",float64,,404
+IfnowhyTheycantswallow,"If no, why?/They can't swallow ",float64,,404
+CM,"If other, specify ",str,,422
+Ifyeswhy,"If yes, why?",str,,35
+Areyouawarethateveryoneint,Are you aware that everyone in the community is at equal risk of of the onchocer,str,,2
+Haveyoutakentheivermectindr,Have you taken the ivermectin drug before?,str,,2
+CQ,"If no, why?",str,,413
+Haveanyofyourrelativestaken,Have any of your relatives taken the ivermectin drug before? ,str,,3
+CS,"If no, why?",str,,417
+Howmanytimesdoyoutakethed,How many times do you take the drug in a year ?,str,,10
+Howlonginweeksistheperiod,How long in weeks is the period of distribution of ivermectin drug in your commu,str,,0
+Howmanytimesistheivermectin,How many times is the ivermectin drug distributed in your community within the y,str,,1
+Haveyoubeendosedthisyearwi,Have you been dosed this year with the ivermectin drug? ,str,,2
+Ifyeshowmanytimesthisyear,"If yes, how many times this year ",str,,20
+Howmanytimeswereyoudosedla,How many times were you dosed last  year with  ivermectin drug in your community,str,,7
+Didyoutakeallyourdosesofi,Did you take all your doses of ivermectin drug last year?,str,,5
+Ifyeshowmanytimes,"If yes, how many times?",str,,78
+IfyeshowmanytimesOnce,"If yes, how many times?/Once ",float64,,78
+IfyeshowmanytimesTwice,"If yes, how many times?/Twice ",float64,,78
+DD,"If no, why?",str,,374
+DE,If other specify ,str,,419
+Didallofyourrelativestaket,Did all of your relatives take the ivermectin drug last year,str,,5
+DG,"If no, why? ",str,,338
+IfnowhyTravelled,"If no, why? /Travelled ",float64,,338
+IfnowhySeriouslysick,"If no, why? /Seriously sick ",float64,,338
+IfnowhyRefused,"If no, why? /Refused ",float64,,338
+IfnowhyTiredoftakenite,"If no, why? /Tired of taken it every year ",float64,,338
+IfnowhyOther,"If no, why? /Other ",float64,,338
+IfnowhyItisfamilyplanni,"If no, why? /It is family planning ",float64,,338
+IfnowhyIdontlikedrugs,"If no, why? /I don't like drugs",float64,,338
+IfnowhyIamnotinterested,"If no, why? /I am not interested ",float64,,338
+IfnowhyBecauseofmyrelig,"If no, why? /Because of my religion ",float64,,338
+IfnowhyPregnantBreastfeed,"If no, why? /Pregnant/Breastfeeding<1week",float64,,338
+IfnowhyUnderheight,"If no, why? /Under height ",float64,,338
+DS,"If no, why? /Travelled ",float64,,338
+IfnowhyOthers,"If no, why? /Others ",float64,,338
+DU,If other specify ,str,,420
+Didyourrelativestakeivermect,Did your relatives take ivermectin drug this year during the mass administration,str,,3
+DW,"If yes, why?",str,,36
+IfyeswhyTotreattheirskin,"If yes, why?/To treat their skin itching problems",float64,,36
+DY,"If yes, why?/To treat their skin rashes ",float64,,36
+IfyeswhyTopreventonchocer,"If yes, why?/To prevent onchocerciasis ",float64,,36
+IfyeswhyBecausemostpeople,"If yes, why?/Because most people are taken it ",float64,,36
+IfyeswhyTopreventskinitc,"If yes, why?/To prevent skin itching/ skin rashes ",float64,,36
+EC,"If no, why?",str,,390
+ED,"If no, why?/It is family planning ",float64,,392
+EE,"If no, why?/I don't like drugs",float64,,392
+EF,"If no, why?/I am not interested ",float64,,392
+IfnowhyBecauseofmyreligi,"If no, why?/Because of my religion ",float64,,392
+EH,"If no, why?/Other ",float64,,392
+IfnowhyTiredoftakenthed,"If no, why?/Tired of taken the drug every year",float64,,391
+IfnowhyTravelledabsent,"If no, why?/Travelled /absent ",float64,,391
+Ifnowhyseriouslysickpregn,"If no, why?/seriously sick/pregnant ",float64,,391
+EL,"If no, why?/Others ",float64,,391
+EM,If other specify ,str,,410
+Howdopeoplewhodontwhotake,How do people who don't who take drug see those who take it in your community ,str,,2
+EO,How do people who don't who take drug see those who take it in your community /N,float64,,2
+EP,How do people who don't who take drug see those who take it in your community /C,float64,,2
+EQ,How do people who don't who take drug see those who take it in your community /R,float64,,2
+ER,How do people who don't who take drug see those who take it in your community /I,float64,,2
+ES,How do people who don't who take drug see those who take it in your community /O,float64,,2
+ET,If other specify. ,float64,,423
+Howdopeoplewhotakethedrug,How do people who take the drug see those who don't take the drug in your commun,str,,2
+EV,How do people who take the drug see those who don't take the drug in your commun,float64,,2
+EW,How do people who take the drug see those who don't take the drug in your commun,float64,,2
+EX,How do people who take the drug see those who don't take the drug in your commun,float64,,2
+EY,How do people who take the drug see those who don't take the drug in your commun,float64,,2
+EZ,How do people who take the drug see those who don't take the drug in your commun,float64,,2
+FA,If other specify ,str,,421
+Arethereanyculturalorreligi,Are there any cultural or religious practices that prevent people in your commun,str,,2
+FC,"If yes,what is it?",str,,422
+Shouldtheperiodinweeksford,Should the period in weeks for distribution be extended?,str,,3
+Areyoureadytopayinthefutu,Are you ready to pay in the future in case we are asked to?,str,,1
+Age,RECODE of Whatisyourage (What is your age),int8,1=18-20; 2=21-30; 3=31-40; 4=above 40,0
+S_Whatisyoursex,What is your sex,int32,1=Female; 2=Male,0
+S_Whatisyourethnicity,What is your ethnicity ,int32,1=Akan; 2=Ewe; 3=Ga; 4=Notherner; 5=Other,0
+S_Ifotherspecify,If other specify,float64,1=Nfante,421
+S_Whatisyoureducationallevel,What is your educational level ,int32,1=JHS/JSS level; 2=No formal education; 3=Primary level; 4=SHS/SSS/O'LEVEL; 5=Tertiary ,0
+Educational_level,RECODE of S_Whatisyoureducationallevel (What is your educational level ),int32,1=No formal education; 2=Primary; 3=J.H.S; 4=S.H.S; 5=Tertiary,0
+S_Whatisyourmaritalstatus,What is your marital status ,float64,1=Divorced/Separated ; 2=Married; 3=Single; 4=Widow,1
+Marital_status,RECODE of S_Whatisyourmaritalstatus (What is your marital status ),float64,1=Single; 2=Married,1
+S_Doyouhavechildren,Do you have children? ,int32,1=No; 2=Yes,0
+S_Whichreligiondoyoubelong,Which religion do you belong?,int32,1=African Traditional Religion; 2=Christianity; 3=Islam,0
+Religion,RECODE of S_Whichreligiondoyoubelong (Which religion do you belong?),int32,1=Christianity; 2=Islamic; 3=Traditional,0
+S_Whatworkdoyoudo,What work do you do?,float64,1=Artisan; 2=Other ; 3=Seamstress/hairdressers; 4=Trader/Farmer; 5=Unemployed ,2
+Occupation_status,RECODE of S_Whatworkdoyoudo (What work do you do?),float64,2=Employed; 1=Unemployed; 3=Others,2
+S_S,If other specify,float64,1=Accountant; 2=Accountant ; 3=Administrator ; 4=Agric officer; 5=Anaesthetist ; 6=Banking; 7=Banking ; 8=Barbar; 9=Barber; 10=Car mate; 11=Cashier; 12=Commercial driver; 13=Commercial driver ; 14=Commercial rider; 15=Commercial rider ; 16=Driver; 17=Driver ; 18=Environmental health worker ; 19=Health worker; 20=Health worker ; 21=Madam; 22=Maison; 23=Mate; 24=Mate ; 25=Midwife ; 26=Midwive; 27=Midwive ; 28=Mobile money merchant; 29=Motor rider; 30=Nurse; 31=Nurse ; 32=Pastor; 33=Pharmacist ; 34=Physicians assistant; 35=Police; 36=Police ; 37=Service personnel ; 38=Student; 39=Student ; 40=Student Nurse; 41=Tailor; 42=Taxi Driver ; 43=Taxi driver; 44=Taxi driver ; 45=Teacher; 46=Teacher ; 47=Teller; 48=Trotro driver,269
+S_Howlonghaveyoulivedhere,How long have you lived here?,float64,1=> 1 and above; 2=>=3 months to 1 Year,3
+Numberofchildren,"RECODE of Ifyeshowmanyarethey (If yes, how many are they?)",float64,1=1-2; 2=3-4; 3=5/6; 4=Above 6,149
+Monthly_Income,RECODE of Whatisyouraveragemonthlyinc (What is your average monthly income?),float64,1=0-500; 2=501-1000; 3=1001-1500; 4=1501-2000; 5=Above 2000,5
+K_Haveyoueverheardaboutonchoc,Have you ever heard about onchocerciasis before?,float64,1=No; 2=Yes,1
+K_Ifyeswhatisit,"If yes, what is it ?",float64,1=Blindness; 2=Disease ; 3=Skin Rashes ,33
+K_Doyouknowhowonchocerciasisi,Do you know how onchocerciasis is transmitted? ,float64,1=No; 2=Yes,34
+K_Ifyeshowisonchocerciasistr,"If yes, how is onchocerciasis transmitted? ",float64,1=By an insect ,36
+K_Ifitisaninsectwhatisthe,"If it is an insect,  what is the name of the insect",float64,1=Blackfly ; 2=Others ,34
+K_AK,"If other, specify ",float64,1=I don't know; 2=don't know; 3=no,423
+K_Howdoesitinsecttransmits,How does it ( insect) transmits the onchocerciasis ,float64,1=Through continuous bites from the insect ; 2=Through eating contaminated foods ,32
+K_Doyouknowthatthereisadrug,Do you know that there is a drug for prevention and treatment of onchocerciasis?,float64,1=No; 2=Yes,34
+K_Ifyeswhatisthenameofthe,"If yes, what is the name of the drug?",float64,1=I don't know ; 2=Ivermectine ,36
+K_Cansomeonesclinicalstatepre,Can someone's clinical state prevent him or her from taking the ivermectin drug ,float64,1=No; 2=Not sure ; 3=Yes,33
+K_Canchildrentakeivermectinedr,Can children take ivermectine drug ,float64,1=No; 2=Not sure ; 3=Yes,34
+K_Areyouawarethateveryoneint,Are you aware that everyone in the community is at equal risk of of the onchocer,float64,1=I don't know ; 2=No; 3=Yes,34
+X1,RECODE of K_Haveyoueverheardaboutonchoc (Have you ever heard about onchocerciasi,int32,,0
+K_Ifyeswhatisit1,"RECODE of K_Ifyeswhatisit (If yes, what is it ?)",int32,,0
+K_Doyouknowhowonchocerciasisi1,RECODE of K_Doyouknowhowonchocerciasisi (Do you know how onchocerciasis is trans,int32,,0
+K_Ifyeshowisonchocerciasistr1,"RECODE of K_Ifyeshowisonchocerciasistr (If yes, how is onchocerciasis transmitte",int32,,0
+K_Ifitisaninsectwhatisthe1,"RECODE of K_Ifitisaninsectwhatisthe (If it is an insect,  what is the name of th",int32,,0
+K_Howdoesitinsecttransmits1,RECODE of K_Howdoesitinsecttransmits (How does it ( insect) transmits the onchoc,int32,,0
+K_Doyouknowthatthereisadrug1,RECODE of K_Doyouknowthatthereisadrug (Do you know that there is a drug for prev,int32,,0
+K_Ifyeswhatisthenameofthe1,"RECODE of K_Ifyeswhatisthenameofthe (If yes, what is the name of the drug?)",int32,,0
+K_Cansomeonesclinicalstatepre1,RECODE of K_Cansomeonesclinicalstatepre (Can someone's clinical state prevent hi,int32,,0
+K_Canchildrentakeivermectinedr1,RECODE of K_Canchildrentakeivermectinedr (Can children take ivermectine drug ),int32,,0
+K_Areyouawarethateveryoneint1,RECODE of K_Areyouawarethateveryoneint (Are you aware that everyone in the commu,int32,,0
+Ever_takenIver,Have you taken the ivermectin drug before?,float64,1=No; 2=Yes ,2
+Realtive_takenIver,Have any of your relatives taken the ivermectin drug before? ,float64,1=No ; 2=Yes ,3
+Times_ivertaken,How many times do you take the drug in a year ?,float64,1=One ; 2=Two ,10
+Long_inweeksdistri,How long in weeks is the period of distribution of ivermectin drug in your commu,int32,1=I don't know ; 2=One week ; 3=Two weeks ,0
+times_iverdistributed,How many times is the ivermectin drug distributed in your community within the y,float64,1=I don't know ; 2=Once; 3=twice,1
+Dosed_withverdrug,Have you been dosed this year with the ivermectin drug? ,float64,1=No; 2=Yes,2
+times,"If yes, how many times this year ",float64,1=Once ; 2=Twice ,20
+times_doselastyear,How many times were you dosed last  year with  ivermectin drug in your community,float64,1=I don't know ; 2=Once; 3=Twice ,7
+took_alldoselyear,Did you take all your doses of ivermectin drug last year?,float64,1=No; 2=Not sure ; 3=Yes,5
+allrelative,Did all of your relatives take the ivermectin drug last year,float64,1=I don't know ; 2=No; 3=Yes ,5
+RelativestakeiverMDA,Did your relatives take ivermectin drug this year during the mass administration,float64,1=No; 2=Yes,3
+A_Ever_takenIver,RECODE of Ever_takenIver (Have you taken the ivermectin drug before?),float64,,2
+A_Realtive_takenIver,RECODE of Realtive_takenIver (Have any of your relatives taken the ivermectin dr,float64,,3
+A_Times_ivertaken,RECODE of Times_ivertaken (How many times do you take the drug in a year ?),float64,,10
+A_Long_inweeksdistri,RECODE of Long_inweeksdistri (How long in weeks is the period of distribution of,int32,,0
+A_times_iverdistributed,RECODE of times_iverdistributed (How many times is the ivermectin drug distribut,float64,,1
+A_Dosed_withverdrug,RECODE of Dosed_withverdrug (Have you been dosed this year with the ivermectin d,float64,,2
+A_times,"RECODE of times (If yes, how many times this year )",float64,,20
+A_times_doselastyear,RECODE of times_doselastyear (How many times were you dosed last  year with  ive,float64,,7
+A_took_alldoselyear,RECODE of took_alldoselyear (Did you take all your doses of ivermectin drug last,float64,,5
+A_allrelative,RECODE of allrelative (Did all of your relatives take the ivermectin drug last y,float64,,5
+A_RelativestakeiverMDA,RECODE of RelativestakeiverMDA (Did your relatives take ivermectin drug this yea,float64,,3
+Arethereanyculturalorreligi1,Are there any cultural or religious practices that prevent people in your commun,float64,1=I don't know ; 2=No; 3=Yes,2
+Areyoureadytopayinthefutu1,Are you ready to pay in the future in case we are asked to?,float64,1=No; 2=Not sure; 3=Yes ,1

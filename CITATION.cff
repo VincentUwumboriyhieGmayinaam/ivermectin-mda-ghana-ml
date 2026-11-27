@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite them as below."
+title: "Predicting incomplete adherence to ivermectin mass drug administration for onchocerciasis in Ghana using machine learning: code and de-identified data"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/VincentUwumboriyhieGmayinaam/ivermectin-mda-ghana-ml"
+authors:
+  - family-names: "Gmayinaam"
+    given-names: "Vincent Uwumboriyhie"
+    affiliation: "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+    orcid: "https://orcid.org/0000-0001-6997-1903"
+  - family-names: "Yabila"
+    given-names: "Solomon Alhasan"
+    affiliation: "Regional Institute for Population Studies, University of Ghana, Accra, Ghana"
+  - family-names: "Dzissem"
+    given-names: "Patrick Elorm"
+    affiliation: "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+  - family-names: "Kamaldeen"
+    given-names: "Rukaya Dongu"
+    affiliation: "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+  - family-names: "Quashie"
+    given-names: "Leonard Edem"
+    affiliation: "Fred N. Binka School of Public Health, University of Health and Allied Sciences, Hohoe, Ghana"
+  - family-names: "Tetteh"
+    given-names: "Christopher Odopey"
+    affiliation: "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+  - family-names: "Manyeh"
+    given-names: "Alfred Kwesi"
+    affiliation: "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+    orcid: "https://orcid.org/0000-0002-7005-5707"
+keywords:
+  - onchocerciasis
+  - ivermectin
+  - mass drug administration
+  - adherence
+  - machine learning
+  - Ghana
+  - neglected tropical diseases

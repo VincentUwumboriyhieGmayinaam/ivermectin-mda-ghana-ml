@@ -1,0 +1,290 @@
+{
+  "loso": [
+    {
+      "outcome": "adherence",
+      "model": "Logistic regression",
+      "pooled_auc": 0.49651823346160895,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 46,
+          "events": 18,
+          "auc": 0.5059523809523809,
+          "mean_pred": 0.20795979878749488,
+          "observed": 0.391304347826087
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 225,
+          "events": 23,
+          "auc": 0.7814248816185967,
+          "mean_pred": 0.34518202750592636,
+          "observed": 0.10222222222222223
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 55,
+          "events": 21,
+          "auc": 0.7058823529411764,
+          "mean_pred": 0.34901060737646256,
+          "observed": 0.38181818181818183
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 97,
+          "events": 40,
+          "auc": 0.41425438596491226,
+          "mean_pred": 0.2696133800000213,
+          "observed": 0.41237113402061853
+        }
+      ]
+    },
+    {
+      "outcome": "adherence",
+      "model": "Random forest",
+      "pooled_auc": 0.5058640278541322,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 46,
+          "events": 18,
+          "auc": 0.49007936507936506,
+          "mean_pred": 0.2794496686918701,
+          "observed": 0.391304347826087
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 225,
+          "events": 23,
+          "auc": 0.7348256564786912,
+          "mean_pred": 0.3554433000550653,
+          "observed": 0.10222222222222223
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 55,
+          "events": 21,
+          "auc": 0.6484593837535013,
+          "mean_pred": 0.3926628013133072,
+          "observed": 0.38181818181818183
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 97,
+          "events": 40,
+          "auc": 0.5228070175438596,
+          "mean_pred": 0.29688333646987686,
+          "observed": 0.41237113402061853
+        }
+      ]
+    },
+    {
+      "outcome": "adherence",
+      "model": "XGBoost",
+      "pooled_auc": 0.583165353368762,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 46,
+          "events": 18,
+          "auc": 0.4761904761904762,
+          "mean_pred": 0.26131319999694824,
+          "observed": 0.391304347826087
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 225,
+          "events": 23,
+          "auc": 0.6706844597503229,
+          "mean_pred": 0.3017595112323761,
+          "observed": 0.10222222222222223
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 55,
+          "events": 21,
+          "auc": 0.680672268907563,
+          "mean_pred": 0.4811604619026184,
+          "observed": 0.38181818181818183
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 97,
+          "events": 40,
+          "auc": 0.5570175438596492,
+          "mean_pred": 0.2827405333518982,
+          "observed": 0.41237113402061853
+        }
+      ]
+    },
+    {
+      "outcome": "knowledge",
+      "model": "Logistic regression",
+      "pooled_auc": 0.19276927282668124,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 45,
+          "events": 29,
+          "auc": 0.3857758620689655,
+          "mean_pred": 0.4766143395623339,
+          "observed": 0.6444444444444445
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 210,
+          "events": 26,
+          "auc": 0.44941471571906355,
+          "mean_pred": 0.7406294799136446,
+          "observed": 0.12380952380952381
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 43,
+          "events": 34,
+          "auc": 0.5784313725490197,
+          "mean_pred": 0.4163330071539284,
+          "observed": 0.7906976744186046
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 93,
+          "events": 66,
+          "auc": 0.425645342312009,
+          "mean_pred": 0.33500122438515595,
+          "observed": 0.7096774193548387
+        }
+      ]
+    },
+    {
+      "outcome": "knowledge",
+      "model": "Random forest",
+      "pooled_auc": 0.18890103881902678,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 45,
+          "events": 29,
+          "auc": 0.40086206896551724,
+          "mean_pred": 0.5222582603376796,
+          "observed": 0.6444444444444445
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 210,
+          "events": 26,
+          "auc": 0.420255016722408,
+          "mean_pred": 0.7400287024342531,
+          "observed": 0.12380952380952381
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 43,
+          "events": 34,
+          "auc": 0.5359477124183006,
+          "mean_pred": 0.45514922618587106,
+          "observed": 0.7906976744186046
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 93,
+          "events": 66,
+          "auc": 0.34595959595959597,
+          "mean_pred": 0.3980158840491259,
+          "observed": 0.7096774193548387
+        }
+      ]
+    },
+    {
+      "outcome": "knowledge",
+      "model": "XGBoost",
+      "pooled_auc": 0.21242482230727172,
+      "per": [
+        {
+          "subdistrict": "Bira Onwam",
+          "n": 45,
+          "events": 29,
+          "auc": 0.40948275862068967,
+          "mean_pred": 0.5317474007606506,
+          "observed": 0.6444444444444445
+        },
+        {
+          "subdistrict": "Kumawu",
+          "n": 210,
+          "events": 26,
+          "auc": 0.43290133779264217,
+          "mean_pred": 0.8351284265518188,
+          "observed": 0.12380952380952381
+        },
+        {
+          "subdistrict": "Oyoko",
+          "n": 43,
+          "events": 34,
+          "auc": 0.5,
+          "mean_pred": 0.4996955394744873,
+          "observed": 0.7906976744186046
+        },
+        {
+          "subdistrict": "Woraso",
+          "n": 93,
+          "events": 66,
+          "auc": 0.40544332210998874,
+          "mean_pred": 0.3949025571346283,
+          "observed": 0.7096774193548387
+        }
+      ]
+    }
+  ],
+  "fe": [
+    {
+      "var": "inadequate_k",
+      "label": "Inadequate knowledge",
+      "OR": 3.2831113611661684,
+      "lo": 1.0512831124293607,
+      "hi": 10.253013752794054,
+      "p": 0.040752526456748046
+    },
+    {
+      "var": "edu_secondary_plus",
+      "label": "Senior high or tertiary education",
+      "OR": 0.48622886790901304,
+      "lo": 0.2836223366831387,
+      "hi": 0.8335680283609183,
+      "p": 0.008744845856480832
+    },
+    {
+      "var": "no_health_worker",
+      "label": "No information from health worker/volunteer",
+      "OR": 2.6410138684686175,
+      "lo": 0.818148606291873,
+      "hi": 8.52529014876213,
+      "p": 0.10431742993354906
+    },
+    {
+      "var": "not_willing_to_pay",
+      "label": "Not willing to pay for ivermectin",
+      "OR": 2.337235279234907,
+      "lo": 0.9854351497858072,
+      "hi": 5.543407652637144,
+      "p": 0.054021125722575614
+    },
+    {
+      "var": "age10",
+      "label": "Age (per 10 years)",
+      "OR": 0.9241662101504192,
+      "lo": 0.7086440972475654,
+      "hi": 1.2052357273575287,
+      "p": 0.5605009955126007
+    },
+    {
+      "var": "male",
+      "label": "Male sex",
+      "OR": 1.222051665538117,
+      "lo": 0.7299993849943566,
+      "hi": 2.04576922110151,
+      "p": 0.445574972355561
+    }
+  ],
+  "fe_n": 422,
+  "fe_ref": "Bira Onwam"
+}

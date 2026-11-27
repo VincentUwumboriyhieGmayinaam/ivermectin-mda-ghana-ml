@@ -1,0 +1,187 @@
+outcome,model,feature,label,mean_abs_shap,units,direction
+adherence,k-nearest neighbours,subdistrict,Sub-district,0.06013538429049561,probability,
+adherence,k-nearest neighbours,t_ignorant,Takers see non-takers as 'ignorant',0.026622807412928433,probability,
+adherence,k-nearest neighbours,t_go_blind,Takers see non-takers as 'at risk of blindness',0.02317165351119695,probability,
+adherence,k-nearest neighbours,nt_ridiculous,Non-takers see takers as 'ridiculous',0.02038498780146682,probability,
+adherence,k-nearest neighbours,supports_longer_period,Wants a longer distribution period,0.019626367115814027,probability,
+adherence,k-nearest neighbours,knowledge_pct,Knowledge score (% correct),0.018659166190125507,probability,
+adherence,k-nearest neighbours,src_church_mosque,Information from church/mosque,0.01186033377016899,probability,
+adherence,k-nearest neighbours,education,Educational level (0 none – 4 tertiary),0.011544254373399747,probability,
+adherence,k-nearest neighbours,src_health_worker,Information from health worker/volunteer,0.01144394214424859,probability,
+adherence,k-nearest neighbours,nt_not_serious,Non-takers see takers as 'not serious',0.009956857742605166,probability,
+adherence,k-nearest neighbours,age,Age (years),0.009210851439514525,probability,
+adherence,k-nearest neighbours,income,Monthly income (GH₵),0.008253094526644003,probability,
+adherence,k-nearest neighbours,ethnicity,Ethnicity,0.008057464871409991,probability,
+adherence,k-nearest neighbours,src_relatives,Information from relatives,0.0075032615571561075,probability,
+adherence,k-nearest neighbours,muslim_trad,Muslim/traditional religion,0.007195765849646164,probability,
+adherence,k-nearest neighbours,n_children,Number of children,0.007103622168441754,probability,
+adherence,k-nearest neighbours,nt_cowards,Non-takers see takers as 'cowards',0.006964114063772462,probability,
+adherence,k-nearest neighbours,male,Male sex,0.00676205387458465,probability,
+adherence,k-nearest neighbours,employed,Employed,0.006709956058369006,probability,
+adherence,k-nearest neighbours,src_info_centre,Information from community information centre,0.0063845589979664155,probability,
+adherence,k-nearest neighbours,married,Married,0.006261273338683871,probability,
+adherence,k-nearest neighbours,willing_to_pay,Willing to pay for ivermectin,0.003656359703384994,probability,
+adherence,k-nearest neighbours,no_cultural_barrier,No cultural/religious barrier perceived,0.0035612262189965633,probability,
+adherence_dummies,k-nearest neighbours,subdistrict_Kumawu,Sub-district: Kumawu,0.03008026283003309,probability,-0.9383427795155069
+adherence_dummies,k-nearest neighbours,subdistrict_Woraso,Sub-district: Woraso,0.028201936425752378,probability,0.9599158212262601
+adherence_dummies,k-nearest neighbours,t_ignorant,Takers see non-takers as 'ignorant',0.026622807412928433,probability,-0.9287985236094825
+adherence_dummies,k-nearest neighbours,t_go_blind,Takers see non-takers as 'at risk of blindness',0.02317165351119695,probability,0.9041018450438264
+adherence_dummies,k-nearest neighbours,nt_ridiculous,Non-takers see takers as 'ridiculous',0.02038498780146682,probability,0.9223301191975728
+adherence_dummies,k-nearest neighbours,supports_longer_period,Wants a longer distribution period,0.019626367115814027,probability,-0.9081749420752263
+adherence_dummies,k-nearest neighbours,knowledge_pct,Knowledge score (% correct),0.018659166190125507,probability,-0.8462279028055857
+adherence_dummies,k-nearest neighbours,subdistrict_Bira Onwam,Sub-district: Bira Onwam,0.013214826491361888,probability,0.8328812485934615
+adherence_dummies,k-nearest neighbours,src_church_mosque,Information from church/mosque,0.01186033377016899,probability,0.8061489738282425
+adherence_dummies,k-nearest neighbours,education,Educational level (0 none – 4 tertiary),0.011544254373399747,probability,-0.6927276789264661
+adherence_dummies,k-nearest neighbours,src_health_worker,Information from health worker/volunteer,0.01144394214424859,probability,-0.8754888631020171
+adherence_dummies,k-nearest neighbours,nt_not_serious,Non-takers see takers as 'not serious',0.009956857742605166,probability,0.7947636473776403
+adherence_dummies,k-nearest neighbours,age,Age (years),0.009210851439514525,probability,-0.5384226490461643
+adherence_dummies,k-nearest neighbours,income,Monthly income (GH₵),0.008253094526644003,probability,-0.204666179973584
+adherence_dummies,k-nearest neighbours,src_relatives,Information from relatives,0.0075032615571561075,probability,0.5756565999934926
+adherence_dummies,k-nearest neighbours,muslim_trad,Muslim/traditional religion,0.007195765849646164,probability,0.5290079097593365
+adherence_dummies,k-nearest neighbours,n_children,Number of children,0.007103622168441754,probability,0.024339598711488334
+adherence_dummies,k-nearest neighbours,nt_cowards,Non-takers see takers as 'cowards',0.006964114063772462,probability,-0.5970155507134993
+adherence_dummies,k-nearest neighbours,male,Male sex,0.00676205387458465,probability,0.13293389070379016
+adherence_dummies,k-nearest neighbours,employed,Employed,0.006709956058369006,probability,-0.759495800432534
+adherence_dummies,k-nearest neighbours,src_info_centre,Information from community information centre,0.0063845589979664155,probability,-0.4141854386902657
+adherence_dummies,k-nearest neighbours,married,Married,0.006261273338683871,probability,0.37159699219632963
+adherence_dummies,k-nearest neighbours,subdistrict_Oyoko,Sub-district: Oyoko,0.005682169426204957,probability,0.4311017247574838
+adherence_dummies,k-nearest neighbours,ethnicity_Akan,Ethnicity: Akan,0.004619540731941852,probability,0.23536426193206367
+adherence_dummies,k-nearest neighbours,ethnicity_Northerner,Ethnicity: Northerner,0.004009817849092403,probability,-0.40530791679798683
+adherence_dummies,k-nearest neighbours,willing_to_pay,Willing to pay for ivermectin,0.003656359703384994,probability,-0.05436091052701812
+adherence_dummies,k-nearest neighbours,no_cultural_barrier,No cultural/religious barrier perceived,0.0035612262189965633,probability,0.5151197314968573
+adherence_dummies,k-nearest neighbours,ethnicity_Other,Ethnicity: Other,0.0021624230204233146,probability,0.5539676241935765
+adherence_Logistic regression,Logistic regression,subdistrict,Sub-district,0.24722242876114778,log-odds,
+adherence_Logistic regression,Logistic regression,t_go_blind,Takers see non-takers as 'at risk of blindness',0.13790155128539583,log-odds,
+adherence_Logistic regression,Logistic regression,t_ignorant,Takers see non-takers as 'ignorant',0.13029304234658995,log-odds,
+adherence_Logistic regression,Logistic regression,knowledge_pct,Knowledge score (% correct),0.11221948180006111,log-odds,
+adherence_Logistic regression,Logistic regression,nt_ridiculous,Non-takers see takers as 'ridiculous',0.09890210285762788,log-odds,
+adherence_Logistic regression,Logistic regression,supports_longer_period,Wants a longer distribution period,0.08395785157101211,log-odds,
+adherence_Logistic regression,Logistic regression,nt_not_serious,Non-takers see takers as 'not serious',0.0785878578926584,log-odds,
+adherence_Logistic regression,Logistic regression,src_health_worker,Information from health worker/volunteer,0.07081873489732726,log-odds,
+adherence_Logistic regression,Logistic regression,education,Educational level (0 none – 4 tertiary),0.06425215578958791,log-odds,
+adherence_Logistic regression,Logistic regression,willing_to_pay,Willing to pay for ivermectin,0.05038646090489785,log-odds,
+adherence_Logistic regression,Logistic regression,married,Married,0.050045341843043975,log-odds,
+adherence_Logistic regression,Logistic regression,src_church_mosque,Information from church/mosque,0.04293131228817176,log-odds,
+adherence_Logistic regression,Logistic regression,age,Age (years),0.0383034204718234,log-odds,
+adherence_Logistic regression,Logistic regression,employed,Employed,0.03668827377012098,log-odds,
+adherence_Logistic regression,Logistic regression,ethnicity,Ethnicity,0.03367690187407807,log-odds,
+adherence_Logistic regression,Logistic regression,src_info_centre,Information from community information centre,0.032745606464133645,log-odds,
+adherence_Logistic regression,Logistic regression,no_cultural_barrier,No cultural/religious barrier perceived,0.032744956372647405,log-odds,
+adherence_Logistic regression,Logistic regression,src_relatives,Information from relatives,0.03232653304250816,log-odds,
+adherence_Logistic regression,Logistic regression,muslim_trad,Muslim/traditional religion,0.031183100945535308,log-odds,
+adherence_Logistic regression,Logistic regression,nt_cowards,Non-takers see takers as 'cowards',0.026582189921474802,log-odds,
+adherence_Logistic regression,Logistic regression,n_children,Number of children,0.021047617599147188,log-odds,
+adherence_Logistic regression,Logistic regression,male,Male sex,0.018200529452287454,log-odds,
+adherence_Logistic regression,Logistic regression,income,Monthly income (GH₵),0.01056526788463178,log-odds,
+adherence_Logistic regression_dummies,Logistic regression,age,Age (years),0.0383034204718234,log-odds,-0.9188146486574358
+adherence_Logistic regression_dummies,Logistic regression,education,Educational level (0 none – 4 tertiary),0.06425215578958791,log-odds,-0.9710636931671354
+adherence_Logistic regression_dummies,Logistic regression,n_children,Number of children,0.021047617599147188,log-odds,0.3229352977167381
+adherence_Logistic regression_dummies,Logistic regression,income,Monthly income (GH₵),0.01056526788463178,log-odds,-0.7780183673008223
+adherence_Logistic regression_dummies,Logistic regression,knowledge_pct,Knowledge score (% correct),0.11221948180006111,log-odds,-0.9942350162707786
+adherence_Logistic regression_dummies,Logistic regression,male,Male sex,0.018200529452287454,log-odds,0.8978782847604231
+adherence_Logistic regression_dummies,Logistic regression,married,Married,0.050045341843043975,log-odds,0.944847163957886
+adherence_Logistic regression_dummies,Logistic regression,muslim_trad,Muslim/traditional religion,0.031183100945535308,log-odds,0.8882106093832227
+adherence_Logistic regression_dummies,Logistic regression,employed,Employed,0.03668827377012098,log-odds,-0.9551040441973846
+adherence_Logistic regression_dummies,Logistic regression,src_relatives,Information from relatives,0.03232653304250816,log-odds,0.9346358698658624
+adherence_Logistic regression_dummies,Logistic regression,src_health_worker,Information from health worker/volunteer,0.07081873489732726,log-odds,-0.9839225573577866
+adherence_Logistic regression_dummies,Logistic regression,src_info_centre,Information from community information centre,0.032745606464133645,log-odds,-0.9648621317465275
+adherence_Logistic regression_dummies,Logistic regression,src_church_mosque,Information from church/mosque,0.04293131228817176,log-odds,0.9449058062164528
+adherence_Logistic regression_dummies,Logistic regression,no_cultural_barrier,No cultural/religious barrier perceived,0.032744956372647405,log-odds,-0.9550265872328647
+adherence_Logistic regression_dummies,Logistic regression,willing_to_pay,Willing to pay for ivermectin,0.05038646090489785,log-odds,-0.984280658112494
+adherence_Logistic regression_dummies,Logistic regression,supports_longer_period,Wants a longer distribution period,0.08395785157101211,log-odds,-0.945989819389207
+adherence_Logistic regression_dummies,Logistic regression,nt_not_serious,Non-takers see takers as 'not serious',0.0785878578926584,log-odds,0.97770405165114
+adherence_Logistic regression_dummies,Logistic regression,nt_cowards,Non-takers see takers as 'cowards',0.026582189921474802,log-odds,-0.9394382779170855
+adherence_Logistic regression_dummies,Logistic regression,nt_ridiculous,Non-takers see takers as 'ridiculous',0.09890210285762788,log-odds,0.9890547441331489
+adherence_Logistic regression_dummies,Logistic regression,t_ignorant,Takers see non-takers as 'ignorant',0.13029304234658995,log-odds,-0.9948796433453482
+adherence_Logistic regression_dummies,Logistic regression,t_go_blind,Takers see non-takers as 'at risk of blindness',0.13790155128539583,log-odds,0.9685750866173672
+adherence_Logistic regression_dummies,Logistic regression,ethnicity_Akan,Ethnicity: Akan,0.017544764981821215,log-odds,-0.8698556606317217
+adherence_Logistic regression_dummies,Logistic regression,ethnicity_Northerner,Ethnicity: Northerner,0.00762978707517315,log-odds,0.14804100866779293
+adherence_Logistic regression_dummies,Logistic regression,ethnicity_Other,Ethnicity: Other,0.016863478697919976,log-odds,0.978301379771986
+adherence_Logistic regression_dummies,Logistic regression,subdistrict_Bira Onwam,Sub-district: Bira Onwam,0.05628287947736407,log-odds,0.9721162867615366
+adherence_Logistic regression_dummies,Logistic regression,subdistrict_Kumawu,Sub-district: Kumawu,0.1503354299504769,log-odds,-0.9863372238773912
+adherence_Logistic regression_dummies,Logistic regression,subdistrict_Oyoko,Sub-district: Oyoko,0.01592759239661063,log-odds,0.6997423588309561
+adherence_Logistic regression_dummies,Logistic regression,subdistrict_Woraso,Sub-district: Woraso,0.0809336652967676,log-odds,0.9841787498710713
+adherence_XGBoost,XGBoost,knowledge_pct,Knowledge score (% correct),0.5890132630140417,log-odds,
+adherence_XGBoost,XGBoost,subdistrict,Sub-district,0.25602433264165253,log-odds,
+adherence_XGBoost,XGBoost,t_go_blind,Takers see non-takers as 'at risk of blindness',0.19359357492465978,log-odds,
+adherence_XGBoost,XGBoost,education,Educational level (0 none – 4 tertiary),0.15360418181391938,log-odds,
+adherence_XGBoost,XGBoost,t_ignorant,Takers see non-takers as 'ignorant',0.14841579556923104,log-odds,
+adherence_XGBoost,XGBoost,age,Age (years),0.12263795366261956,log-odds,
+adherence_XGBoost,XGBoost,income,Monthly income (GH₵),0.0868668431128831,log-odds,
+adherence_XGBoost,XGBoost,n_children,Number of children,0.08287472567596994,log-odds,
+adherence_XGBoost,XGBoost,supports_longer_period,Wants a longer distribution period,0.06730459894460404,log-odds,
+adherence_XGBoost,XGBoost,nt_not_serious,Non-takers see takers as 'not serious',0.05904538479543359,log-odds,
+adherence_XGBoost,XGBoost,nt_ridiculous,Non-takers see takers as 'ridiculous',0.05550036134652961,log-odds,
+adherence_XGBoost,XGBoost,src_relatives,Information from relatives,0.04830043593129302,log-odds,
+adherence_XGBoost,XGBoost,src_church_mosque,Information from church/mosque,0.04073571091989522,log-odds,
+adherence_XGBoost,XGBoost,muslim_trad,Muslim/traditional religion,0.036362769328917535,log-odds,
+adherence_XGBoost,XGBoost,ethnicity,Ethnicity,0.0360649764710783,log-odds,
+adherence_XGBoost,XGBoost,married,Married,0.035329355923767174,log-odds,
+adherence_XGBoost,XGBoost,willing_to_pay,Willing to pay for ivermectin,0.0326281584585724,log-odds,
+adherence_XGBoost,XGBoost,male,Male sex,0.03144509517273978,log-odds,
+adherence_XGBoost,XGBoost,src_health_worker,Information from health worker/volunteer,0.029736407909731668,log-odds,
+adherence_XGBoost,XGBoost,src_info_centre,Information from community information centre,0.02473573917129471,log-odds,
+adherence_XGBoost,XGBoost,employed,Employed,0.019903505553535997,log-odds,
+adherence_XGBoost,XGBoost,nt_cowards,Non-takers see takers as 'cowards',0.013615903323150215,log-odds,
+adherence_XGBoost,XGBoost,no_cultural_barrier,No cultural/religious barrier perceived,0.013355330220890402,log-odds,
+adherence_XGBoost_dummies,XGBoost,age,Age (years),0.12263795366261956,log-odds,-0.6282817041627901
+adherence_XGBoost_dummies,XGBoost,education,Educational level (0 none – 4 tertiary),0.15360418181391938,log-odds,-0.5968548472572551
+adherence_XGBoost_dummies,XGBoost,n_children,Number of children,0.08287472567596994,log-odds,0.6228114939253852
+adherence_XGBoost_dummies,XGBoost,income,Monthly income (GH₵),0.0868668431128831,log-odds,-0.3314305773873016
+adherence_XGBoost_dummies,XGBoost,knowledge_pct,Knowledge score (% correct),0.5890132630140417,log-odds,-0.7947028322404293
+adherence_XGBoost_dummies,XGBoost,male,Male sex,0.03144509517273978,log-odds,0.7104230598498485
+adherence_XGBoost_dummies,XGBoost,married,Married,0.035329355923767174,log-odds,0.8311266780429244
+adherence_XGBoost_dummies,XGBoost,muslim_trad,Muslim/traditional religion,0.036362769328917535,log-odds,0.7844080559925991
+adherence_XGBoost_dummies,XGBoost,employed,Employed,0.019903505553535997,log-odds,-0.7591959580999087
+adherence_XGBoost_dummies,XGBoost,src_relatives,Information from relatives,0.04830043593129302,log-odds,0.8551088863351567
+adherence_XGBoost_dummies,XGBoost,src_health_worker,Information from health worker/volunteer,0.029736407909731668,log-odds,-0.8493388328030054
+adherence_XGBoost_dummies,XGBoost,src_info_centre,Information from community information centre,0.02473573917129471,log-odds,0.2548698180693792
+adherence_XGBoost_dummies,XGBoost,src_church_mosque,Information from church/mosque,0.04073571091989522,log-odds,0.8151044567957824
+adherence_XGBoost_dummies,XGBoost,no_cultural_barrier,No cultural/religious barrier perceived,0.013355330220890402,log-odds,-0.8479332564518414
+adherence_XGBoost_dummies,XGBoost,willing_to_pay,Willing to pay for ivermectin,0.0326281584585724,log-odds,-0.8116505505478924
+adherence_XGBoost_dummies,XGBoost,supports_longer_period,Wants a longer distribution period,0.06730459894460404,log-odds,-0.2621745946886226
+adherence_XGBoost_dummies,XGBoost,nt_not_serious,Non-takers see takers as 'not serious',0.05904538479543359,log-odds,0.9024486959522375
+adherence_XGBoost_dummies,XGBoost,nt_cowards,Non-takers see takers as 'cowards',0.013615903323150215,log-odds,-0.5864739431174791
+adherence_XGBoost_dummies,XGBoost,nt_ridiculous,Non-takers see takers as 'ridiculous',0.05550036134652961,log-odds,0.6771897226092761
+adherence_XGBoost_dummies,XGBoost,t_ignorant,Takers see non-takers as 'ignorant',0.14841579556923104,log-odds,-0.9331744507982316
+adherence_XGBoost_dummies,XGBoost,t_go_blind,Takers see non-takers as 'at risk of blindness',0.19359357492465978,log-odds,0.855866795131704
+adherence_XGBoost_dummies,XGBoost,ethnicity_Akan,Ethnicity: Akan,0.01890658579690241,log-odds,-0.7970504982376753
+adherence_XGBoost_dummies,XGBoost,ethnicity_Northerner,Ethnicity: Northerner,0.016663915613098136,log-odds,-0.4326721664857418
+adherence_XGBoost_dummies,XGBoost,ethnicity_Other,Ethnicity: Other,0.020963190045484605,log-odds,0.8909038188337293
+adherence_XGBoost_dummies,XGBoost,subdistrict_Bira Onwam,Sub-district: Bira Onwam,0.02398847560833118,log-odds,0.835291635811833
+adherence_XGBoost_dummies,XGBoost,subdistrict_Kumawu,Sub-district: Kumawu,0.20605875060609574,log-odds,-0.78552055797594
+adherence_XGBoost_dummies,XGBoost,subdistrict_Oyoko,Sub-district: Oyoko,0.03778405804913623,log-odds,-0.8428292913858478
+adherence_XGBoost_dummies,XGBoost,subdistrict_Woraso,Sub-district: Woraso,0.04755078521023238,log-odds,0.8919000923224853
+knowledge,XGBoost,subdistrict,Sub-district,1.2055344888440254,log-odds,
+knowledge,XGBoost,income,Monthly income (GH₵),0.09249008883921014,log-odds,
+knowledge,XGBoost,src_church_mosque,Information from church/mosque,0.06811397539361207,log-odds,
+knowledge,XGBoost,education,Educational level (0 none – 4 tertiary),0.051753842765513015,log-odds,
+knowledge,XGBoost,src_info_centre,Information from community information centre,0.037404008896883265,log-odds,
+knowledge,XGBoost,employed,Employed,0.036943619397333094,log-odds,
+knowledge,XGBoost,src_health_worker,Information from health worker/volunteer,0.03026774729175679,log-odds,
+knowledge,XGBoost,age,Age (years),0.02660619416166945,log-odds,
+knowledge,XGBoost,n_children,Number of children,0.021578892831430982,log-odds,
+knowledge,XGBoost,ethnicity,Ethnicity,0.015094774088922345,log-odds,
+knowledge,XGBoost,married,Married,0.010663659298135078,log-odds,
+knowledge,XGBoost,muslim_trad,Muslim/traditional religion,0.007485299500400948,log-odds,
+knowledge,XGBoost,src_relatives,Information from relatives,0.0031498194111825523,log-odds,
+knowledge,XGBoost,male,Male sex,0.0029383933436913927,log-odds,
+knowledge_dummies,XGBoost,subdistrict_Kumawu,Sub-district: Kumawu,1.0769041843731384,log-odds,-0.9904286519834382
+knowledge_dummies,XGBoost,income,Monthly income (GH₵),0.09249008883921014,log-odds,-0.5736303555190011
+knowledge_dummies,XGBoost,subdistrict_Woraso,Sub-district: Woraso,0.09112126169645268,log-odds,0.9688139299509951
+knowledge_dummies,XGBoost,subdistrict_Oyoko,Sub-district: Oyoko,0.0823220869149927,log-odds,0.9643981329137066
+knowledge_dummies,XGBoost,src_church_mosque,Information from church/mosque,0.06811397539361207,log-odds,0.7210326209081095
+knowledge_dummies,XGBoost,education,Educational level (0 none – 4 tertiary),0.051753842765513015,log-odds,-0.6581787226453077
+knowledge_dummies,XGBoost,src_info_centre,Information from community information centre,0.037404008896883265,log-odds,-0.8205802029271306
+knowledge_dummies,XGBoost,employed,Employed,0.036943619397333094,log-odds,0.7460255199446777
+knowledge_dummies,XGBoost,src_health_worker,Information from health worker/volunteer,0.03026774729175679,log-odds,-0.9421384437658585
+knowledge_dummies,XGBoost,age,Age (years),0.02660619416166945,log-odds,-0.09680807953779946
+knowledge_dummies,XGBoost,n_children,Number of children,0.021578892831430982,log-odds,-0.3658892042662326
+knowledge_dummies,XGBoost,ethnicity_Northerner,Ethnicity: Northerner,0.014377488471243692,log-odds,0.4890727823504826
+knowledge_dummies,XGBoost,married,Married,0.010663659298135078,log-odds,-0.6683771707636316
+knowledge_dummies,XGBoost,muslim_trad,Muslim/traditional religion,0.007485299500400948,log-odds,0.700338538112499
+knowledge_dummies,XGBoost,subdistrict_Bira Onwam,Sub-district: Bira Onwam,0.006472576140423718,log-odds,0.5415987933549009
+knowledge_dummies,XGBoost,src_relatives,Information from relatives,0.0031498194111825523,log-odds,-0.6789604454989875
+knowledge_dummies,XGBoost,male,Male sex,0.0029383933436913927,log-odds,-0.3621336136453146
+knowledge_dummies,XGBoost,ethnicity_Other,Ethnicity: Other,0.0007172856176786525,log-odds,-0.39483971555181774
+knowledge_dummies,XGBoost,ethnicity_Akan,Ethnicity: Akan,0.0,log-odds,

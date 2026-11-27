@@ -1,0 +1,83 @@
+{
+  "knowledge": {
+    "best_model": "XGBoost",
+    "final_params": {
+      "XGBoost": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.7
+      },
+      "Logistic regression": {
+        "C": 0.01,
+        "l1_ratio": 0.0
+      }
+    },
+    "features": [
+      "age",
+      "education",
+      "n_children",
+      "income",
+      "male",
+      "married",
+      "muslim_trad",
+      "employed",
+      "src_relatives",
+      "src_health_worker",
+      "src_info_centre",
+      "src_church_mosque",
+      "ethnicity",
+      "subdistrict"
+    ]
+  },
+  "adherence": {
+    "best_model": "k-nearest neighbours",
+    "final_params": {
+      "k-nearest neighbours": {
+        "n_neighbors": 51,
+        "weights": "distance"
+      },
+      "XGBoost": {
+        "subsample": 0.7,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "min_child_weight": 1,
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.7
+      },
+      "Logistic regression": {
+        "C": 0.01,
+        "l1_ratio": 0.0
+      }
+    },
+    "features": [
+      "age",
+      "education",
+      "n_children",
+      "income",
+      "knowledge_pct",
+      "male",
+      "married",
+      "muslim_trad",
+      "employed",
+      "src_relatives",
+      "src_health_worker",
+      "src_info_centre",
+      "src_church_mosque",
+      "no_cultural_barrier",
+      "willing_to_pay",
+      "supports_longer_period",
+      "nt_not_serious",
+      "nt_cowards",
+      "nt_ridiculous",
+      "t_ignorant",
+      "t_go_blind",
+      "ethnicity",
+      "subdistrict"
+    ]
+  }
+}

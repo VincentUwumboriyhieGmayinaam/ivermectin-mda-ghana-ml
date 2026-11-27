@@ -1,0 +1,201 @@
+{
+  "knowledge": {
+    "scale": "knowledge",
+    "n_items_candidate": 33,
+    "n_zero_variance": 0,
+    "n_sparse": 1,
+    "n_items_ge95": 0,
+    "n_items_ge90": 21,
+    "kr20": 0.9750748301671451,
+    "kr20_ci": [
+      0.9665850236945639,
+      0.9804963204736045
+    ],
+    "omega": 0.9934420764219951,
+    "srmr_1f": 0.04907835586211244,
+    "eig1": 26.678136526515182,
+    "eig2": 1.5108621124662247,
+    "eig_ratio": 17.65755875826926,
+    "var_first": 0.8336917664535994,
+    "pa_factors": 2,
+    "item_rest_median": 0.8695436842544132,
+    "item_rest_min": 0.052168147444346086,
+    "item_rest_max": 0.9646265969009846,
+    "n_item_rest_lt_020": 2,
+    "irt_info_peak_theta": -1.4499999999999997,
+    "irt_info_peak": 117.30014723647352,
+    "n_items_final": 31,
+    "dropped_items": [
+      "Effect: enlarged (hanging) groin",
+      "Effect: light sensitivity"
+    ],
+    "kr20_final": 0.9778628662367845,
+    "kr20_final_ci": [
+      0.9696212331982331,
+      0.9830246603366009
+    ],
+    "omega_final": 0.9947033581066923,
+    "srmr_final": 0.04386394887763754,
+    "pct_score_mean": 88.14916495081216,
+    "pct_score_sd": 24.31933803843558,
+    "pct_score_median": 96.7741935483871,
+    "pct_score_iqr": [
+      90.32258064516128,
+      100.0
+    ],
+    "pct_at_max": 38.53427895981088,
+    "pct_ge80": 89.83451536643025,
+    "pct_ge90": 78.01418439716312,
+    "never_heard_n": 32
+  },
+  "outcomes": {
+    "knowledge_new": {
+      "n": 380,
+      "pct": 89.83451536643025,
+      "ci": [
+        86.58680022933494,
+        92.36520444874702
+      ]
+    },
+    "adherence_new": {
+      "n": 321,
+      "pct": 75.88652482269504,
+      "ci": [
+        71.58864847786826,
+        79.71844061560343
+      ]
+    },
+    "adherence_components": {
+      "twice_last": 89.83451536643025,
+      "all_last": 81.56028368794325,
+      "dosed_now": 95.50827423167848,
+      "twice_and_all": 77.54137115839244
+    },
+    "never_taken": 11,
+    "knowledge_ge70": 91.96217494089835,
+    "knowledge_ge75": 91.01654846335697,
+    "knowledge_ge85": 84.86997635933807,
+    "knowledge_ge90": 78.01418439716312
+  },
+  "validity": {
+    "know_vs_education_spearman": [
+      0.20495854096410815,
+      2.1560779908237445e-05
+    ],
+    "know_by_source_relatives": {
+      "median_yes": 96.7741935483871,
+      "median_no": 96.7741935483871,
+      "mean_yes": 96.3270520600447,
+      "mean_no": 94.59005376344084,
+      "p": 0.013903439110143204
+    },
+    "know_by_source_health_worker": {
+      "median_yes": 96.7741935483871,
+      "median_no": 90.32258064516128,
+      "mean_yes": 95.1993903987808,
+      "mean_no": 87.5,
+      "p": 0.0004987439413464993
+    },
+    "know_by_source_info_centre": {
+      "median_yes": 96.7741935483871,
+      "median_no": 91.93548387096774,
+      "mean_yes": 95.75448573389548,
+      "mean_no": 91.12903225806453,
+      "p": 2.8830178404594586e-08
+    },
+    "know_by_source_church_mosque": {
+      "median_yes": 93.54838709677419,
+      "median_no": 96.7741935483871,
+      "mean_yes": 92.33110164333539,
+      "mean_no": 95.46850998463901,
+      "p": 2.9344070405441593e-06
+    },
+    "know_vs_own_dosing_spearman": [
+      0.4428634082777403,
+      9.572008130671087e-22
+    ],
+    "adh_new_by_know_new": {
+      "0": 39.53488372093023,
+      "1": 80.0
+    },
+    "adh_new_by_know_new_p": 1.2613405639759006e-08,
+    "adh_new_by_education": {
+      "1": 55.55555555555556,
+      "2": 72.72727272727273,
+      "3": 62.5,
+      "4": 87.22222222222223,
+      "5": 74.13793103448276
+    },
+    "know_new_by_education": {
+      "1": 83.33333333333334,
+      "2": 90.9090909090909,
+      "3": 90.0,
+      "4": 88.88888888888889,
+      "5": 93.10344827586206
+    },
+    "know_by_education_kw_p": 2.184073751545916e-06,
+    "icc_subdistrict_knowledge_pct": 0.10984867115708345,
+    "icc_subdistrict_own_dosing": 0.13431763075811606,
+    "icc_subdistrict_know_new": 0.06339531955876568,
+    "icc_subdistrict_adh_new": 0.16799526973243895,
+    "by_subdistrict": {
+      "Bira Onwam": {
+        "n": 46,
+        "know_new": 93.47826086956522,
+        "adh_new": 60.86956521739131,
+        "k_pct_mean": 90.32258064516131
+      },
+      "Kumawu": {
+        "n": 225,
+        "know_new": 92.0,
+        "adh_new": 89.77777777777777,
+        "k_pct_mean": 91.89964157706095
+      },
+      "Oyoko": {
+        "n": 55,
+        "know_new": 72.72727272727273,
+        "adh_new": 61.81818181818181,
+        "k_pct_mean": 70.85043988269796
+      },
+      "Woraso": {
+        "n": 97,
+        "know_new": 92.78350515463917,
+        "adh_new": 58.76288659793815,
+        "k_pct_mean": 88.22746923844362
+      }
+    }
+  },
+  "knowledge_final_items": [
+    "Heard of onchocerciasis",
+    "Onchocerciasis is a disease",
+    "Knows how it is transmitted",
+    "Transmitted by an insect",
+    "Vector is the blackfly",
+    "Transmitted through bites",
+    "Knows a drug exists",
+    "Drug is ivermectin",
+    "Clinical state can preclude treatment",
+    "Children can take ivermectin",
+    "Everyone is at equal risk",
+    "Symptom: skin rash",
+    "Symptom: fever (distractor)",
+    "Symptom: diarrhoea (distractor)",
+    "Symptom: itching",
+    "Symptom: eye redness",
+    "Effect: blindness/visual impairment",
+    "Effect: extreme itching",
+    "Effect: skin disfigurement",
+    "Prevention: medication",
+    "Prevention: long-sleeved clothing",
+    "Prevention: bed nets (distractor)",
+    "Prevention: nutritious meals (distractor)",
+    "Prevention: killing the vector",
+    "Ivermectin prevents itching",
+    "Ivermectin prevents malaria (distractor)",
+    "Ivermectin prevents rashes",
+    "Exclusion: seriously ill",
+    "Exclusion: pregnant/breastfeeding",
+    "Exclusion: height <90 cm",
+    "Exclusion: blind people (distractor)"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "sources": {
+  "Health worker or volunteer": {
+   "k": 381,
+   "n": 389,
+   "pct": 97.9
+  },
+  "Community information centre": {
+   "k": 329,
+   "n": 389,
+   "pct": 84.6
+  },
+  "Relatives": {
+   "k": 101,
+   "n": 389,
+   "pct": 26.0
+  },
+  "Church or mosque": {
+   "k": 53,
+   "n": 389,
+   "pct": 13.6
+  }
+ },
+ "components": {
+  "Ever taken ivermectin": 97.4,
+  "Dosed twice last year": 89.8,
+  "Took all doses offered last year": 81.6,
+  "Dosed in this year's round": 95.5,
+  "Complete adherence (all three rounds)": 75.9
+ },
+ "know_by_sub": {
+  "Kumawu": 92.0,
+  "Woraso": 92.8,
+  "Oyoko": 72.7,
+  "Bira Onwam": 93.5
+ },
+ "adh_by_sub": {
+  "Kumawu": 89.8,
+  "Woraso": 58.8,
+  "Oyoko": 61.8,
+  "Bira Onwam": 60.9
+ },
+ "know_mean_all": 88.1,
+ "know_sd_all": 24.3,
+ "know_median_all": 96.8,
+ "know_q1": 90.3,
+ "know_q3": 100.0,
+ "know_mean_aware": 94.8,
+ "know_mean_never": 7.1,
+ "know_max_never": 29.0,
+ "pct_full_score": 38.5
+}

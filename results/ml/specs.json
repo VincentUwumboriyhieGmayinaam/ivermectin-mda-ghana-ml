@@ -1,0 +1,118 @@
+{
+  "primary": {
+    "spec": {
+      "knowledge": {
+        "y": "low_knowledge",
+        "num": [
+          "age",
+          "education",
+          "n_children",
+          "income"
+        ],
+        "bin": [
+          "male",
+          "married",
+          "muslim_trad",
+          "employed",
+          "src_relatives",
+          "src_health_worker",
+          "src_info_centre",
+          "src_church_mosque"
+        ],
+        "cat": [
+          "ethnicity",
+          "subdistrict"
+        ]
+      },
+      "adherence": {
+        "y": "incomplete_adherence",
+        "num": [
+          "age",
+          "education",
+          "n_children",
+          "income",
+          "knowledge_pct"
+        ],
+        "bin": [
+          "male",
+          "married",
+          "muslim_trad",
+          "employed",
+          "src_relatives",
+          "src_health_worker",
+          "src_info_centre",
+          "src_church_mosque",
+          "no_cultural_barrier",
+          "willing_to_pay",
+          "supports_longer_period",
+          "nt_not_serious",
+          "nt_cowards",
+          "nt_ridiculous",
+          "t_ignorant",
+          "t_go_blind"
+        ],
+        "cat": [
+          "ethnicity",
+          "subdistrict"
+        ]
+      }
+    }
+  },
+  "sens_nosub": {
+    "spec": {
+      "knowledge": {
+        "y": "low_knowledge",
+        "num": [
+          "age",
+          "education",
+          "n_children",
+          "income"
+        ],
+        "bin": [
+          "male",
+          "married",
+          "muslim_trad",
+          "employed",
+          "src_relatives",
+          "src_health_worker",
+          "src_info_centre",
+          "src_church_mosque"
+        ],
+        "cat": [
+          "ethnicity"
+        ]
+      },
+      "adherence": {
+        "y": "incomplete_adherence",
+        "num": [
+          "age",
+          "education",
+          "n_children",
+          "income",
+          "knowledge_pct"
+        ],
+        "bin": [
+          "male",
+          "married",
+          "muslim_trad",
+          "employed",
+          "src_relatives",
+          "src_health_worker",
+          "src_info_centre",
+          "src_church_mosque",
+          "no_cultural_barrier",
+          "willing_to_pay",
+          "supports_longer_period",
+          "nt_not_serious",
+          "nt_cowards",
+          "nt_ridiculous",
+          "t_ignorant",
+          "t_go_blind"
+        ],
+        "cat": [
+          "ethnicity"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Predicting incomplete adherence to ivermectin mass drug administration for onchocerciasis in Ghana using machine learning: code and de-identified data",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Analysis code and a de-identified dataset for a community-based cross-sectional survey of 423 adults in the four sub-districts of Sekyere Kumawu District, Ashanti Region, Ghana (September–November 2022). The code scores knowledge of onchocerciasis against the correct answers to 31 items, evaluates the scale's psychometric properties, defines adherence to ivermectin mass drug administration from participants' own dosing across successive rounds, and develops and validates seven machine-learning algorithms (repeated nested cross-validation, SHAP, leave-one-sub-district-out validation) to predict incomplete adherence and lower knowledge. The code is released under the MIT licence; the data are released under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Gmayinaam, Vincent Uwumboriyhie",
+      "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana",
+      "orcid": "0000-0001-6997-1903"
+    },
+    {
+      "name": "Yabila, Solomon Alhasan",
+      "affiliation": "Regional Institute for Population Studies, University of Ghana, Accra, Ghana"
+    },
+    {
+      "name": "Dzissem, Patrick Elorm",
+      "affiliation": "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+    },
+    {
+      "name": "Kamaldeen, Rukaya Dongu",
+      "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+    },
+    {
+      "name": "Quashie, Leonard Edem",
+      "affiliation": "Fred N. Binka School of Public Health, University of Health and Allied Sciences, Hohoe, Ghana"
+    },
+    {
+      "name": "Tetteh, Christopher Odopey",
+      "affiliation": "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+    },
+    {
+      "name": "Manyeh, Alfred Kwesi",
+      "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana",
+      "orcid": "0000-0002-7005-5707"
+    }
+  ],
+  "keywords": [
+    "onchocerciasis",
+    "ivermectin",
+    "mass drug administration",
+    "adherence",
+    "machine learning",
+    "Ghana",
+    "neglected tropical diseases"
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0"
+}

@@ -1,0 +1,34 @@
+{
+  "knowledge_final": {
+    "n_items": 31,
+    "n_ge90": 21,
+    "n_ge95": 0,
+    "eig_ratio": 17.915117791899284,
+    "pa_factors": 2,
+    "item_rest_median": 0.8699417766071462,
+    "item_rest_min": 0.2656782079137804,
+    "item_rest_max": 0.96544067287915,
+    "irt_peak_theta": -1.4499999999999997,
+    "irt_a_median": 4.216362689220236,
+    "irt_b_median": -1.4742898724531375,
+    "n_irt_items": 31
+  },
+  "knowledge_aware": {
+    "n": 391,
+    "kr20": 0.7572536785670166,
+    "kr20_ci": [
+      0.6216947340150628,
+      0.8553269999452897
+    ],
+    "mean": 94.62063086104006,
+    "median": 96.66666666666667,
+    "pct_max": 41.687979539641944,
+    "pct_ge80": 97.18670076726342,
+    "n_items": 30
+  },
+  "inadequate_knowledge_composition": {
+    "n": 43,
+    "never_heard": 32,
+    "aware": 11
+  }
+}
