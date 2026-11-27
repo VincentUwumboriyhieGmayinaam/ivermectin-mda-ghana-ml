@@ -6,8 +6,8 @@ This repository has the analysis code and a de-identified dataset for the manusc
 adherence to ivermectin mass drug administration for onchocerciasis in Ghana using machine learning: a
 cross-sectional study*, submitted to PLOS Neglected Tropical Diseases.
 
-**Authors:** Vincent Uwumboriyhie Gmayinaam, Solomon Alhasan Yabila, Patrick Elorm Dzissem, Rukaya Dongu Kamaldeen,
-Leonard Edem Quashie, Christopher Odopey Tetteh, Alfred Kwesi Manyeh
+**Authors:** Vincent Uwumboriyhie Gmayinaam, Solomon Alhassan Yabila, Patrick Elorm Dzissem, Rukaya Dongu Kamaldeen,
+Leonard Edem Quarshie, Christopher Tetteh Odopey, Alfred Kwesi Manyeh
 
 **Contact:** Vincent Uwumboriyhie Gmayinaam, vugmayinaam@uhas.edu.gh (ORCID 0000-0001-6997-1903)
 

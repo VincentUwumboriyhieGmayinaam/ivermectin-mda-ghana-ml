@@ -10,23 +10,23 @@
       "orcid": "0000-0001-6997-1903"
     },
     {
-      "name": "Yabila, Solomon Alhasan",
+      "name": "Yabila, Solomon Alhassan",
       "affiliation": "Regional Institute for Population Studies, University of Ghana, Accra, Ghana"
     },
     {
       "name": "Dzissem, Patrick Elorm",
-      "affiliation": "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
+      "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
     },
     {
       "name": "Kamaldeen, Rukaya Dongu",
       "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
     },
     {
-      "name": "Quashie, Leonard Edem",
-      "affiliation": "Fred N. Binka School of Public Health, University of Health and Allied Sciences, Hohoe, Ghana"
+      "name": "Quarshie, Leonard Edem",
+      "affiliation": "Centre for Neglected Tropical Diseases Research, Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
     },
     {
-      "name": "Tetteh, Christopher Odopey",
+      "name": "Odopey, Christopher Tetteh",
       "affiliation": "Institute of Health Research, University of Health and Allied Sciences, Ho, Ghana"
     },
     {
@@ -46,5 +46,5 @@
   ],
   "access_right": "open",
   "language": "eng",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
